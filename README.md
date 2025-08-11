@@ -1,4 +1,4 @@
-## 👋 Hi there, I'm Aarya K B
+##  Hi there, I'm Aarya K B
 
 
 ---
@@ -39,10 +39,8 @@ Certified Ethical Hacker (CEH) and cybersecurity enthusiast with strong foundati
 
 
 
+# Certifications
 
-##  Certifications
-
-<div align="center">
 
 <img src="https://img.shields.io/badge/CEH_(Certified_Ethical_Hacker)_v12-EC--Council-red?style=for-the-badge&logo=ec-council&logoColor=white&color=000000" alt="CEH v12" />
 <img src="https://img.shields.io/badge/Certified_Security_Tester_(CST)-TechByHeart-blue?style=for-the-badge&color=000000" alt="CST" />
@@ -52,39 +50,14 @@ Certified Ethical Hacker (CEH) and cybersecurity enthusiast with strong foundati
 
 </div>
 
-<p align="center">
-
-</p>
-
-
 ---
 
-##  Projects
+## Projects
 
-| **Project**                                                                 | **Description**                                                                                  |
-|------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
-| [SIEM Implementation using Splunk](https://github.com/aaryakb/SIEM-Splunk) | Implemented SIEM with log collection, real-time alerts, dashboards, and threat detection workflows. |
-| [Vulnerability Assessment using Nessus](https://github.com/aaryakb/VA-Nessus) | Scanned Metasploitable2, identified vulnerabilities, and created a CVE-aligned remediation plan. |
-| [SafeVault – AES File Encryption App](https://github.com/aaryakb/SafeVault) | Developed a Django app to encrypt/decrypt files/messages using AES symmetric encryption. |
+| **Project**                                | **Description**                                                                                  |
+|--------------------------------------------|------------------------------------------------------------------------------------------------|
+| SIEM Implementation using Splunk            | Implemented a Security Information and Event Management (SIEM) system with log collection, real-time alerts, dashboards, and threat detection workflows. |
+| Vulnerability Assessment using Nessus       | Conducted vulnerability scanning on Metasploitable 2, identified critical security issues, and developed a CVE-aligned remediation plan. |
+| SafeVault – AES File Encryption App         | Developed a Django-based application for secure file and message encryption/decryption using AES symmetric encryption. |
 
----
 
-## 🧠 Currently Learning
-
-- Advanced penetration testing techniques  
-- Malware analysis & reverse engineering  
-- Threat intelligence & reporting  
-- Networking fundamentals (CCNA topics)
-
----
-
-## 📫 How to Reach Me
-
-- 📧 Email: aaryakb003@gmail.com  
-- 💼 LinkedIn: [aarya-kb-](https://www.linkedin.com/in/aarya-kb-)  
-- 📍 Location: Kochi, Kerala  
-- ⚡ Fun Fact: I started learning cybersecurity by building a file encryption tool... and never stopped!
-
----
-
-> “Success is when preparation meets opportunity — and I’m preparing every day.” 🚀
